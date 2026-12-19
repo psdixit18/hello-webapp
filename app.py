@@ -11,7 +11,7 @@ def hello():
     envn = os.environ.get("ENVN", "")
     pod = os.environ.get("POD", "")
     host_num = os.environ.get("HOST_NUM", "")
-    return f"Hello World!!! from {dc}-{envn}-{pod}-{host_num} ..."
+    return f"Hello World!! From {dc}-{envn}-{pod}-{host_num}."
 
 
 if __name__ == "__main__":
